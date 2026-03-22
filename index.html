@@ -40,7 +40,7 @@
   </div>
 
   <script>
-    const apiKey="9ba5bf09bacbec9ea974dc8f39c50a7c";
+    const apiKey = import.meta.env.VITE_API_KEY;
     const apiUrl="https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
 
     const searchBox=document.querySelector(".search input")
